@@ -1,4 +1,4 @@
-# Meeting 1 - Getting Organised
+## Group Roles
 
 * @Kai - Lead Programmer
 * @Mike - Lead Designer
